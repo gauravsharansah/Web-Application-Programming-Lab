@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a class="logo" href="#">Gaurav<span>.</span></a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-btn" href="register.html">Register</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <div>
+                <h1>Hello, I am <span>Gaurav Sharan Kumar</span></h1>
+                <p>Computer Engineering Undergraduate | AI-ML Enthusiast</p>
+                <div class="hero-buttons">
+                    <a class="btn" href="#projects">View Projects</a>
+                    <a class="btn btn-outline" href="#contact">Contact Me</a>
+                </div>
+            </div>
+            <img class="hero-photo" src="images/profile.jpg" alt="Profile Picture">
+        </div>
+    </header>
+    <main>
+        <section id="about">
+            <div class="about">
+                <h2>About Me</h2>
+                <p>I am a Computer Engineering undergraduate with a passion for Artificial Intelligence and Machine Learning. I enjoy working on innovative projects and continuously learning new technologies.</p>
+                <h3>Skills</h3>
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                </ul>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <h3>AI Chatbot</h3>
+                        <p>A chatbot that uses natural language processing to provide helpful responses to user queries.</p>
+                        <a href="#">View Project &rarr;</a>
+                    </article>
+                    <article class="project-card">
+                        <h3>Image Recognition System</h3>
+                        <p>An image recognition system that can identify and classify objects in images.</p>
+                        <a href="#">View Project &rarr;</a>
+                    </article>
+                    <article class="project-card">
+                        <h3>Predictive Analytics Tool</h3>
+                        <p>A tool that uses machine learning to predict future trends based on historical data.</p>
+                        <a href="#">View Project &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form class="form-card" action="#" method="POST">
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+                </div>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Gaurav Sharan Kumar.</p>
+    </footer>
+</body>
+</html>
