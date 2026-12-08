@@ -12,6 +12,9 @@ Web-Application-Programming-Lab/
 │   ├── style.css           # Shared, responsive stylesheet
 │   └── images/
 │       └── profile.jpg
+├── Website/                # Lab: Google home page clone
+│   ├── index.html          # Search page (top bar, logo, search box, footer)
+│   └── style.css           # Stylesheet for the page
 └── README.md
 ```
 
@@ -20,6 +23,7 @@ Web-Application-Programming-Lab/
 | Lab               | Folder                 | Description                                   | Topics                                                                |
 | ----------------- | ---------------------- | --------------------------------------------- | --------------------------------------------------------------------- |
 | Portfolio website | [Portfolio](https://github.com/gauravsharansah/Web-Application-Programming-Lab/tree/main/Portfolio) | A personal portfolio with a registration form | HTML5 semantic elements, forms and validation, CSS, responsive design |
+| Google home page clone | [Website](https://github.com/gauravsharansah/Web-Application-Programming-Lab/tree/main/Website) | A copy of the Google home page (light mode) | HTML forms, inline SVG, CSS flexbox, hover effects |
 
 New labs will be added as separate folders and listed in this table.
 
