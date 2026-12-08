@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Sharan Kumar | Student Profile</title>
+</head>
+<body>
+    <header>
+        <h1>Gaurav Sharan Kumar</h1>
+        <p>Computer Engineering student who is passionate about AI, machine learning and the web</p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#interests">Interests</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile.jpg" alt="Photo of Gaurav Sharan Kumar" width="200">
+            <p>
+                I am a third-year Computer Engineering (BCT) student. I enjoy working on
+                innovative projects in Artificial Intelligence and Machine Learning, and this
+                semester I am learning web application programming. I like to keep learning
+                new technologies and turning ideas into working software.
+            </p>
+            <p>
+                Visit <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs</a>,
+                my favourite place to learn HTML.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor in Computer Engineering (running)</td>
+                        <td>Engineering College</td>
+                        <td>2024 - present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Higher Secondary School</td>
+                        <td>2022 - 2024</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Secondary School</td>
+                        <td>2022</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+            <h3>My hobbies</h3>
+            <ul>
+                <li>Building AI and machine learning projects</li>
+                <li>Coding in Python and JavaScript</li>
+                <li>Reading about new technology</li>
+                <li>Playing chess</li>
+            </ul>
+            <h3>My goals this semester</h3>
+            <ol>
+                <li>Build and publish my own portfolio website</li>
+                <li>Learn JavaScript and DOM programming properly</li>
+                <li>Complete every web lab and project on time</li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="phone">Phone (10 digits):</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10"
+                           title="Enter exactly 10 digits" required>
+                </p>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <p>
+                    <label for="program">Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">-- Select --</option>
+                        <option value="bct">Computer Engineering (BCT)</option>
+                        <option value="bei">Electronics, Communication and Information Engineering (BEI)</option>
+                        <option value="bel">Electrical Engineering (BEL)</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="webdev" name="interests" value="web-development">
+                    <label for="webdev">Web development</label>
+                    <input type="checkbox" id="ai" name="interests" value="ai">
+                    <label for="ai">AI</label>
+                    <input type="checkbox" id="networks" name="interests" value="networks">
+                    <label for="networks">Networks</label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+                <p>
+                    <button type="submit">Send</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gaurav Sharan Kumar | <a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
