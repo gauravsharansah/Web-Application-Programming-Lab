@@ -2,6 +2,8 @@
 
 A two-page static portfolio website built with plain HTML and CSS. It is part of the [Web Application Programming Lab](https://github.com/gauravsharansah/Web-Application-Programming-Lab) repository.
 
+**Live demo:** [https://gauravsharansah.github.io/Web-Application-Programming-Lab/Portfolio/](https://gauravsharansah.github.io/Web-Application-Programming-Lab/Portfolio/) (registration page: [register.html](https://gauravsharansah.github.io/Web-Application-Programming-Lab/Portfolio/register.html))
+
 ## Pages
 
 - **Home (`index.html`)** has a hero section, about and skills, project cards, and a contact form.

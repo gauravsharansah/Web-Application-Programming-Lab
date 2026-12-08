@@ -2,6 +2,8 @@
 
 A one-page student profile built with **plain HTML only** (no CSS, no JavaScript). It is part of the [Web Application Programming Lab](https://github.com/gauravsharansah/Web-Application-Programming-Lab) repository and is based on Lab 1.
 
+**Live demo:** [https://gauravsharansah.github.io/Web-Application-Programming-Lab/Assignment-1/profile.html](https://gauravsharansah.github.io/Web-Application-Programming-Lab/Assignment-1/profile.html)
+
 The page looks plain on purpose. The goal is correct, semantic HTML5 structure.
 
 ## What the Page Contains

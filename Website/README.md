@@ -2,6 +2,8 @@
 
 A single-page copy of the Google home page (light mode only), built with plain HTML and CSS as a lab exercise. It is part of the [Web Application Programming Lab](https://github.com/gauravsharansah/Web-Application-Programming-Lab) repository.
 
+**Live demo:** [https://gauravsharansah.github.io/Web-Application-Programming-Lab/Website/](https://gauravsharansah.github.io/Web-Application-Programming-Lab/Website/)
+
 ## Page
 
 - **Home (`index.html`)** has the top bar (Gmail, Images, apps icon, Sign in button), the Google logo, a rounded search box with search, voice and image icons, the "Google Search" and "I'm Feeling Lucky" buttons, a language line, and the footer links.
